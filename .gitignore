@@ -1,0 +1,21 @@
+# Local virtual environment
+venv/
+.venv/
+
+# Python caching layers
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local database/model checkpoints
+models/
+*.onnx
+*.pt
+
+# System temporary uploads
+temp_uploads/
+
+# OS specific files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+selenium
+webdriver-manager
+beautifulsoup4
+pandas
+opencv-python
+numpy
+fastapi
+uvicorn
+python-multipart
